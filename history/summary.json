@@ -12,8 +12,8 @@
     "uptimeYear": "100.00%",
     "time": 781,
     "timeDay": 511,
-    "timeWeek": 713,
-    "timeMonth": 777,
+    "timeWeek": 721,
+    "timeMonth": 778,
     "timeYear": 781,
     "dailyMinutesDown": {}
   },
@@ -22,19 +22,20 @@
     "url": "https://git.officinatecnologica.eu/api/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/git.officinatecnologica.eu.ico",
     "slug": "forgejo",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 525,
-    "timeDay": 340,
+    "time": 524,
+    "timeDay": 398,
     "timeWeek": 497,
-    "timeMonth": 536,
-    "timeYear": 525,
+    "timeMonth": 535,
+    "timeYear": 524,
     "dailyMinutesDown": {
-      "2026-12-01": 1
+      "2026-12-01": 1,
+      "2026-12-19": 1
     }
   },
   {
@@ -50,8 +51,8 @@
     "uptimeYear": "100.00%",
     "time": 517,
     "timeDay": 337,
-    "timeWeek": 485,
-    "timeMonth": 518,
+    "timeWeek": 491,
+    "timeMonth": 519,
     "timeYear": 517,
     "dailyMinutesDown": {}
   },
@@ -60,38 +61,41 @@
     "url": "https://officina.bananawiki.com/login",
     "icon": "https://icons.duckduckgo.com/ip3/officina.bananawiki.com.ico",
     "slug": "bananawiki",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 908,
-    "timeDay": 714,
-    "timeWeek": 805,
-    "timeMonth": 787,
-    "timeYear": 908,
-    "dailyMinutesDown": {}
+    "time": 898,
+    "timeDay": 453,
+    "timeWeek": 723,
+    "timeMonth": 771,
+    "timeYear": 898,
+    "dailyMinutesDown": {
+      "2026-12-19": 0
+    }
   },
   {
     "name": "BananaWiki Hosting Platform",
     "url": "https://hosting.bananawiki.com/login",
     "icon": "https://icons.duckduckgo.com/ip3/hosting.bananawiki.com.ico",
     "slug": "hosting",
-    "status": "up",
+    "status": "down",
     "uptime": "99.35%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.35%",
-    "time": 1467,
-    "timeDay": 518,
-    "timeWeek": 620,
-    "timeMonth": 617,
-    "timeYear": 1467,
+    "time": 1450,
+    "timeDay": 363,
+    "timeWeek": 562,
+    "timeMonth": 615,
+    "timeYear": 1450,
     "dailyMinutesDown": {
       "2026-10-29": 295,
-      "2026-11-03": 347
+      "2026-11-03": 347,
+      "2026-12-19": 0
     }
   },
   {
@@ -107,8 +111,8 @@
     "uptimeYear": "100.00%",
     "time": 740,
     "timeDay": 527,
-    "timeWeek": 662,
-    "timeMonth": 651,
+    "timeWeek": 661,
+    "timeMonth": 652,
     "timeYear": 740,
     "dailyMinutesDown": {}
   }
